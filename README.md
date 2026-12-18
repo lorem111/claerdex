@@ -263,3 +263,7 @@ This project is licensed under the MIT License - see LICENSE file for details.
 ---
 
 **Built with ❤️ on Aeternity Blockchain**
+
+## Author
+
+Built by [Hans Kärtner](https://www.hans.ee/) — read the [Claerdex project writeup](https://www.hans.ee/projects/claerdex).
